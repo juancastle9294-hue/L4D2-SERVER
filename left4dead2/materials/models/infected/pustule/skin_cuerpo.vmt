@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	// 1. EL COLOR BASE
+	"$basetexture" "models\infected\pustule\skin_cuerpo"
+
+	// 2. EL RELIEVE (Aquí es donde llamas a la Normal)
+	"$bumpmap"     "models\infected\pustule\skin_cuerpo_normal"
+
+$halflambert 1
+$phong 1
+$phongboost "1.5"
+$phongexponent 9
+$phongtint "[.85 .85 1]"
+$phongfresnelranges "[.3 4 30]"
+$ambientocclusion 1
+}
